@@ -17,3 +17,8 @@
 
 - **Editor de código:** Visual Studio Code
 - **Lenguaje de marcado:** Markdown
+
+## Comandos Git utilizados
+
+- `git clone`: copia un repositorio remoto a la computadora local.
+- `git switch -c`: crea una rama nueva y cambia a ella.
