@@ -14,3 +14,6 @@
 ## Habilidades técnicas
 
 - **Control de versiones:** Git y GitHub
+
+- **Editor de código:** Visual Studio Code
+- **Lenguaje de marcado:** Markdown
