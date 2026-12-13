@@ -7,3 +7,6 @@
 ## Formación académica
 
 - **Carrera:** Desarrollo de Software
+
+- **Institución:** Instituto Tecnológico San Antonio (TESA)
+- **Curso actual:** Fundamentos de Control de Versiones y DevOps
