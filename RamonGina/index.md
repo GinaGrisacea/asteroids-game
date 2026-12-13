@@ -25,3 +25,7 @@
 
 - `git add` y `git commit`: preparan y registran los cambios con un mensaje descriptivo.
 - `git push -u origin`: publica la rama en GitHub y la enlaza con la rama remota.
+
+## Aprendizajes sobre Issues y Pull Requests
+
+- Los Issues permiten organizar y asignar las tareas de un proyecto.
