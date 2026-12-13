@@ -22,3 +22,6 @@
 
 - `git clone`: copia un repositorio remoto a la computadora local.
 - `git switch -c`: crea una rama nueva y cambia a ella.
+
+- `git add` y `git commit`: preparan y registran los cambios con un mensaje descriptivo.
+- `git push -u origin`: publica la rama en GitHub y la enlaza con la rama remota.
