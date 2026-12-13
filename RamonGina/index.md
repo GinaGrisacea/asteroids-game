@@ -29,3 +29,7 @@
 ## Aprendizajes sobre Issues y Pull Requests
 
 - Los Issues permiten organizar y asignar las tareas de un proyecto.
+
+- Los Sub-Issues dividen una tarea grande en partes más pequeñas.
+
+- Un Pull Request propone integrar los cambios de una rama en la rama principal.
