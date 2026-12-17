@@ -1,0 +1,22 @@
+name: Pipeline DevOps
+
+on:
+  workflow_dispatch:
+
+env:
+  CARPETA: Ramon-Gina
+
+jobs:
+  informacion:
+    name: "1. Informacion"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Datos del contexto de GitHub
+        run: |
+          echo "Actor:               ${{ github.actor }}"
+          echo "Repositorio:         ${{ github.repository }}"
+          echo "Propietario:         ${{ github.repository_owner }}"
+          echo "Rama:                ${{ github.ref_name }}"
+          echo "SHA del commit:      ${{ github.sha }}"
+          echo "ID de ejecucion:     ${{ github.run_id }}"
+          echo "Workflow:            ${{ github.workflow }}"
