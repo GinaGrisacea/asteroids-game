@@ -34,3 +34,21 @@ jobs:
           echo "Arquitectura:        $(uname -m)"
           echo "Hostname:            $(hostname)"
           echo "Directorio actual:   $(pwd)"
+  informe:
+    name: "3. Informe"
+    runs-on: ubuntu-latest
+    needs: sistema
+    steps:
+      - name: Descargar el codigo
+        uses: actions/checkout@v4
+
+      - name: Recorrer la carpeta personal
+        run: |
+          echo "=== Carpetas de $CARPETA ==="
+          find "$CARPETA" -mindepth 1 -type d | sort
+          echo ""
+          echo "=== Archivos Markdown ==="
+          find "$CARPETA" -type f -name "*.md" | sort
+          echo ""
+          echo "Total de carpetas:  $(find "$CARPETA" -mindepth 1 -type d | wc -l)"
+          echo "Total de archivos:  $(find "$CARPETA" -type f -name '*.md' | wc -l)"
