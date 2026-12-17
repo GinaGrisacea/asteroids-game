@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Despliegue simulado con validaciones reales
-BASE="${1:-Apellido-Nombre}"
+BASE="${1:-Ramon-Gina}"
 ERRORES=0
 
 echo "=== Comprobacion 1: existencia de las 3 carpetas ==="
