@@ -20,3 +20,17 @@ jobs:
           echo "SHA del commit:      ${{ github.sha }}"
           echo "ID de ejecucion:     ${{ github.run_id }}"
           echo "Workflow:            ${{ github.workflow }}"
+  sistema:
+    name: "2. Sistema"
+    runs-on: ubuntu-latest
+    needs: informacion
+    steps:
+      - name: Datos del entorno
+        run: |
+          echo "Fecha:               $(date +%Y-%m-%d)"
+          echo "Hora UTC:            $(date -u +%H:%M:%S)"
+          echo "Sistema operativo:   $(. /etc/os-release && echo "$PRETTY_NAME")"
+          echo "Kernel:              $(uname -r)"
+          echo "Arquitectura:        $(uname -m)"
+          echo "Hostname:            $(hostname)"
+          echo "Directorio actual:   $(pwd)"
